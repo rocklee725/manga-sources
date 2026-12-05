@@ -2,4 +2,4 @@
 
 | 名称 | 类型 | 地址 | 备注 |
 | --- | --- | --- | --- |
-| 示例源 | 通用 | `https://example.com/source.json` | 占位，请替换为实际源 |
+| keiyoushi extensions | tachiyomi | `https://github.com/keiyoushi/extensions/raw/repo/index.pb` | Tachiyomi 扩展仓库索引 |
